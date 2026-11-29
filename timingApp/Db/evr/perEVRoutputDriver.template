@@ -47,7 +47,7 @@ record(mbbo, "$(P)EVR:OUT:$(N):source") {
     field(THVL, "7")
     field(THST, "Static 1")
     field(FRVL, "4")
-    field(FRST, "MPS mitigation")
+    field(FRST, "MPS")
     field(FVVL, "6")
     field(FVST, "Clock")
     info(autosaveFields_pass0, "RVAL")
