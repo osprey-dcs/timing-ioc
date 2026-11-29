@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
   <name>EVT $(P)</name>
-  <width>966</width>
+  <width>1044</width>
   <height>870</height>
   <widget type="label" version="2.0.0">
     <name>Label</name>
@@ -249,7 +249,7 @@
   </widget>
   <widget type="group" version="3.0.0">
     <name>FPGA Boot Control</name>
-    <x>610</x>
+    <x>688</x>
     <y>10</y>
     <width>317</width>
     <height>137</height>
@@ -424,7 +424,7 @@
   </widget>
   <widget type="group" version="3.0.0">
     <name>Event RX Log</name>
-    <x>610</x>
+    <x>688</x>
     <y>165</y>
     <width>122</width>
     <height>240</height>
@@ -548,7 +548,7 @@
     <name>Output Configuration</name>
     <x>123</x>
     <y>165</y>
-    <width>472</width>
+    <width>555</width>
     <height>705</height>
     <style>1</style>
     <foreground_color>
@@ -566,28 +566,29 @@
     <widget type="label" version="2.0.0">
       <name>Label_15</name>
       <text>Delay</text>
-      <x>210</x>
-      <y>20</y>
+      <x>283</x>
+      <y>22</y>
       <width>80</width>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_16</name>
       <text>Width</text>
-      <x>300</x>
-      <y>20</y>
+      <x>373</x>
+      <y>22</y>
       <width>80</width>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_19</name>
       <text>Event #s</text>
-      <x>400</x>
-      <y>20</y>
+      <x>473</x>
+      <y>22</y>
       <width>70</width>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_21</name>
       <text>Pulse</text>
-      <x>210</x>
+      <x>283</x>
+      <y>2</y>
       <width>80</width>
     </widget>
     <widget type="template" version="2.0.0">
@@ -677,13 +678,27 @@
       </instances>
       <x>2</x>
       <y>42</y>
-      <width>465</width>
+      <width>540</width>
       <height>630</height>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_38</name>
+      <text>Clock</text>
+      <x>210</x>
+      <y>2</y>
+      <width>80</width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_44</name>
+      <text>Divider</text>
+      <x>210</x>
+      <y>22</y>
+      <width>80</width>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Reference Clock</name>
-    <x>737</x>
+    <x>815</x>
     <y>165</y>
     <width>229</width>
     <height>150</height>
@@ -772,7 +787,7 @@
   <widget type="table" version="2.0.0">
     <name>Table</name>
     <pv_name>pva://$(P)EVR:LOG</pv_name>
-    <x>610</x>
+    <x>688</x>
     <y>411</y>
     <width>290</width>
     <height>319</height>

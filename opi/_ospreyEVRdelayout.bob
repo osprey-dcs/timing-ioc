@@ -1,20 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
   <name>EVR out $(P)</name>
-  <width>465</width>
+  <width>540</width>
   <height>30</height>
-  <widget type="textupdate" version="2.0.0">
-    <name>Label_1</name>
-    <pv_name>$(P)EVR:OUT:$(N):source.DESC</pv_name>
-    <x>5</x>
-    <y>5</y>
-    <background_color>
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <transparent>true</transparent>
-    <horizontal_alignment>2</horizontal_alignment>
-  </widget>
   <widget type="combo" version="2.0.0">
     <name>Combo Box</name>
     <pv_name>$(P)EVR:OUT:$(N):source</pv_name>
@@ -26,7 +14,7 @@
   <widget type="textentry" version="3.0.0">
     <name>Text Entry</name>
     <pv_name>$(P)EVR:OUT:$(N):delay</pv_name>
-    <x>205</x>
+    <x>280</x>
     <y>5</y>
     <width>90</width>
     <horizontal_alignment>2</horizontal_alignment>
@@ -34,7 +22,7 @@
   <widget type="textentry" version="3.0.0">
     <name>Text Entry_1</name>
     <pv_name>$(P)EVR:OUT:$(N):width</pv_name>
-    <x>300</x>
+    <x>375</x>
     <y>5</y>
     <width>90</width>
     <horizontal_alignment>2</horizontal_alignment>
@@ -42,7 +30,7 @@
   <widget type="textentry" version="3.0.0">
     <name>Text Entry_2</name>
     <pv_name>$(P)EVR:OUT:$(N):evt1</pv_name>
-    <x>395</x>
+    <x>470</x>
     <y>5</y>
     <width>30</width>
     <horizontal_alignment>2</horizontal_alignment>
@@ -50,9 +38,35 @@
   <widget type="textentry" version="3.0.0">
     <name>Text Entry_3</name>
     <pv_name>$(P)EVR:OUT:$(N):evt2</pv_name>
-    <x>430</x>
+    <x>505</x>
     <y>5</y>
     <width>30</width>
     <horizontal_alignment>2</horizontal_alignment>
+  </widget>
+  <widget type="textentry" version="3.0.0">
+    <name>Text Entry_4</name>
+    <pv_name>$(P)EVR:OUT:$(N):clkdiv</pv_name>
+    <x>210</x>
+    <y>5</y>
+    <width>60</width>
+    <horizontal_alignment>2</horizontal_alignment>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button</name>
+    <actions>
+      <action type="open_display">
+        <description>Output control detail</description>
+        <file>ospreyEVRout.bob</file>
+        <target>tab</target>
+      </action>
+    </actions>
+    <pv_name>$(P)EVR:OUT:$(N):source.DESC</pv_name>
+    <text>$(pv_value)</text>
+    <x>5</x>
+    <y>5</y>
+    <width>85</width>
+    <height>20</height>
+    <tooltip>Output control detail</tooltip>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
 </display>
