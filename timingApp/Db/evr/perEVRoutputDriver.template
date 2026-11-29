@@ -9,6 +9,7 @@ record(longin, "$(P)EVR:OUT:$(N):onConn_") {
 record(fanout, "$(P)EVR:OUT:$(N):onConn1_") {
     field(LNK0, "$(P)EVR:OUT:$(N):source")
     field(LNK1, "$(P)EVR:OUT:$(N):scl_") # proc delay/width
+    field(LNK2, "$(P)EVR:OUT:$(N):clkdiv")
     field(FLNK, "$(P)EVR:OUT:$(N):onConn2_")
 }
 record(event, "$(P)EVR:OUT:$(N):onConn2_") {
@@ -26,6 +27,7 @@ record(calcout, "$(P)EVR:OUT:$(N):scl_") {
 record(dfanout, "$(P)EVR:OUT:$(N):scl2_") {
     field(OUTA, "$(P)EVR:OUT:$(N):delay.ASLO PP")
     field(OUTB, "$(P)EVR:OUT:$(N):width.ASLO PP")
+    field(OUTC, "$(P)EVR:OUT:$(N):clk.B PP")
 }
 
 record(mbbo, "$(P)EVR:OUT:$(N):source") {
@@ -46,6 +48,8 @@ record(mbbo, "$(P)EVR:OUT:$(N):source") {
     field(THST, "Static 1")
     field(FRVL, "4")
     field(FRST, "MPS mitigation")
+    field(FVVL, "6")
+    field(FVST, "Clock")
     info(autosaveFields_pass0, "RVAL")
 }
 record(ao, "$(P)EVR:OUT:$(N):delay") {
@@ -79,6 +83,23 @@ record(ao, "$(P)EVR:OUT:$(N):width_") {
     field(EGU , "tick")
     field(DRVL, "0")
     field(DRVH, "0x7fffffff")
+}
+
+record(longout, "$(P)EVR:OUT:$(N):clkdiv") {
+    field(DTYP, "FEED Register Write")
+    field(OUT , "@name=$(NAME) reg=EVR:out$(N):clk:div")
+    field(VAL , "1")
+    field(DRVL, "1")
+    field(DRVH, "0x10000")
+    field(FLNK, "$(P)EVR:OUT:$(N):clk")
+    info(autosaveFields_pass0, "VAL")
+}
+record(calc, "$(P)EVR:OUT:$(N):clk") {
+    field(INPA, "$(P)EVR:OUT:$(N):clkdiv") # ticks
+    field(INPB, "$(P)Ref:T CP MS") # S
+    field(CALC, "1/B/A")
+    field(EGU , "Hz")
+    field(PREC, "0")
 }
 
 record(longout, "$(P)EVR:OUT:$(N):evt1") {
