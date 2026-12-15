@@ -243,7 +243,7 @@ Division</text>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Table Sequencer</name>
-    <y>356</y>
+    <y>390</y>
     <width>202</width>
     <height>130</height>
     <style>1</style>
@@ -310,7 +310,7 @@ Division</text>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Software Event</name>
-    <y>286</y>
+    <y>320</y>
     <width>105</width>
     <height>65</height>
     <style>1</style>
@@ -456,7 +456,7 @@ Division</text>
     <name>Reference Clock</name>
     <y>131</y>
     <width>229</width>
-    <height>150</height>
+    <height>179</height>
     <style>1</style>
     <foreground_color>
       <color name="Header_ForeGround" red="255" green="255" blue="255">
@@ -529,6 +529,22 @@ Division</text>
       <text>Divider</text>
       <y>80</y>
       <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_3</name>
+      <actions>
+        <action type="open_display">
+          <description>Open Display</description>
+          <file>ospreyEVGclk.bob</file>
+          <target>tab</target>
+        </action>
+      </actions>
+      <text>Configure</text>
+      <x>59</x>
+      <y>130</y>
+      <width>110</width>
+      <height>20</height>
+      <tooltip>$(actions)</tooltip>
     </widget>
   </widget>
 </display>
