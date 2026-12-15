@@ -103,7 +103,7 @@ file "perSysmonLI.template" {
  { R="FMC:2:SN", REG="FMC:2:serialNumber", DESC="FMC 2 serial number"}
  { R="FMC:2:PN", REG="FMC:2:partNumber", DESC="FMC 2 part number"}
  { R="MGT0:freq",  REG="MARBLE:mgtRefClk0:freq", EGU="Hz",
-   LOW="80000000", HIGH="125000000", LSV="MAJOR", HSV="MAJOR" }
+   LOW="79999000", HIGH="150001000", LSV="MAJOR", HSV="MAJOR" }
  { R="EXT0:freq",  REG="MARBLE:mgt:freq", INP="offset=0", EGU="Hz"}
  { R="EXT1:freq",  REG="MARBLE:mgt:freq", INP="offset=1", EGU="Hz", SCAN="I/O Intr"}
  { R="Y:freq",     REG="MARBLE:mgt:freq", INP="offset=2", EGU="Hz", SCAN="I/O Intr"}

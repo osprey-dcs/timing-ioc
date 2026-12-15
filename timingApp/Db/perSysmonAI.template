@@ -17,4 +17,6 @@ record(ai, "$(P)$(R=$(REG))") {
     field(LSV,  "MINOR")
     field(HSV,  "MINOR")
     field(HHSV, "MAJOR")
+    field(HOPR, "$(HOPR=$(HIHI=$(HIGH=)))")
+    field(LOPR, "$(LOPR=$(LOLO=$(LOW=)))")
 }
